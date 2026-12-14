@@ -47,4 +47,4 @@ alias kexec-prod="kubectx gke_buzzsaw-prod_us-east4_prod-cluster; kubectl exec -
 alias kshell-prod="kexec-prod python -u manage.py shell"
 alias kexec-staging="kubectx gke_buzzsaw-staging_us-east4_staging-cluster; kubectl exec -it deployments/buzzsaw-staging-backend --"
 alias kshell-staging="kexec-staging python -u manage.py shell"
-alias kplay-prod="kubectx gke_buzzsaw-prod_us-east4_prod-cluster; kubectl exec -it buzzsaw-playground-0 -- /bin/bash"
+alias kplay-prod="kubectx gke_buzzsaw-prod_us-east4_prod-cluster; kubectl exec -it deployments/buzzsaw-playground -- /bin/bash"

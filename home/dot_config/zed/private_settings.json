@@ -35,8 +35,9 @@
 	"agent_servers": {
 		"claude-acp": {
 			"default_config_options": {
-				"effort": "medium",
-				"mode": "plan",
+				"ultracode": false,
+                "effort": "medium",
+				"mode": "auto",
 				"fast": false,
 				"model": "opus"
 			},
